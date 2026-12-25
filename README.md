@@ -1,6 +1,6 @@
 # ps5-fw14-payloads-mirror
 
-PS5 payloads for an elfloader payload list (`payloads_v2` format), tested against firmware 14.xx.
+PS5 payloads for an elfloader payload list (`payloads_v2` format), for firmware 14.xx.
 
 List URL for the elfloader:
 
