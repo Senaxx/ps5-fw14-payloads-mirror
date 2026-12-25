@@ -1,6 +1,6 @@
 {
   "name": "Senaxx FW14 payloads",
-  "icons_url": "icons.json",
+  "icons_url": "icons.json?v=1798169127",
   "payloads": [
     {
       "id": "elnino-autoloader",
