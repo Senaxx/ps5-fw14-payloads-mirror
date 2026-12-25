@@ -59,6 +59,19 @@
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
+      "id": "map",
+      "name": "map",
+      "filename": "map.elf",
+      "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/map.elf",
+      "source": "https://github.com/re4re43/map/releases",
+      "source_direct": "https://github.com/re4re43/map/releases/download/105/map_1442.elf",
+      "description": "map 1.0.5 (14.42 beta) by tzc: a mod menu for GTA VI story mode with a pet companion system; open/close with R3 + D-pad Left. This beta is for PPSA38500 on FW 14.42 only. Not affiliated with Rockstar or Sony",
+      "last_update": "2026-12-25",
+      "version": "1.0.5 (14.42 beta)",
+      "category": "Games",
+      "checksum": "f221df1e1df89259353fd1d3037efa120e36bda5c4f0726e80d06d9df1ee06da"
+    },
+    {
       "id": "nexhen-ps5",
       "name": "nexHEN-PS5",
       "filename": "nexHEN-PS5.elf",

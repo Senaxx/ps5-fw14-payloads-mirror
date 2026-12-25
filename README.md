@@ -21,4 +21,6 @@ https://senaxx.github.io/ps5-fw14-payloads-mirror/payloads.json
 
 | `HearBridge.elf` | HearBridge 1.5.3 by X-F1REBALL-X: plays your PS5's game and system audio on regular Bluetooth headphones or earbuds, using the console's own Bluetooth or a USB dongle. After sending it, control it from `http://<ps5-ip>:6767`. Firmware up to 14.42. GPL-3. | [X-F1REBALL-X/HearBridge-PS5](https://github.com/X-F1REBALL-X/HearBridge-PS5/releases) |
 
+| `map.elf` | map 1.0.5 (14.42 beta) by tzc: a mod menu for GTA VI **story mode** with a pet companion system. Send it to elfldr, then open/close the menu with R3 + D-pad Left. This beta build is for `PPSA38500` on firmware 14.42 only. No license stated upstream. Not affiliated with Rockstar Games or Sony. | [re4re43/map](https://github.com/re4re43/map/releases) |
+
 `payloads.json` gives each file's SHA-256 checksum.
