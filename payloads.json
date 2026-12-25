@@ -7,33 +7,42 @@
       "name": "kstuff",
       "filename": "kstuff.elf",
       "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/kstuff.elf",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
       "description": "kstuff-ng: kernel patches to run fake-signed apps and packages (fself/fpkg)",
       "last_update": "2026-12-25",
-      "version": "local",
+      "version": "v1.05",
       "category": "System & Jailbreak",
-      "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf"
+      "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
+      "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
       "id": "nexhen-ps5",
       "name": "nexHEN-PS5",
       "filename": "nexHEN-PS5.elf",
       "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/nexHEN-PS5.elf",
+      "source": "https://github.com/ItsJokerZz/nexHEN/releases",
+      "source_direct": "https://github.com/ItsJokerZz/nexHEN/releases/download/v1.50/nexHEN-PS5.elf",
       "description": "nexHEN v1.50: homebrew enabler with toolbox, plugins, cheats, package installer, FTP (2121) and klog (3232)",
       "last_update": "2026-12-25",
       "version": "v1.50",
       "category": "System & Jailbreak",
-      "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04"
+      "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04",
+      "icon_key": "99eb7278d9c06986097316d2bfe3d022c321bcf91a2bdd666cb31cee0dd5f265"
     },
     {
       "id": "ps5debug-ng",
       "name": "ps5debug-NG",
       "filename": "ps5debug-NG.elf",
       "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/ps5debug-NG.elf",
+      "source": "https://github.com/Pharaoh2k/ps5debug-NG/releases",
+      "source_direct": "https://senaxx.github.io/ps5-fw14-payloads-mirror/ps5debug-NG.elf",
       "description": "ps5debug-NG for FW 14.42, read-only build: memory read and software breakpoints, no other writes",
       "last_update": "2026-12-25",
-      "version": "local",
+      "version": "14.42-readonly",
       "category": "Monitoring & Debugging",
-      "checksum": "3cbf10755067949b2acc0459353d53fde6b48596e6f3ae94547b35237ddf63ac"
+      "checksum": "3cbf10755067949b2acc0459353d53fde6b48596e6f3ae94547b35237ddf63ac",
+      "icon_key": "3b36ccc3ede9cf0aed3baea3cddc67d1df892ce9ef5a14104e275ef920270dd1"
     }
   ]
 }
