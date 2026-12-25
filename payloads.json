@@ -1,6 +1,6 @@
 {
   "name": "Senaxx FW14 payloads",
-  "icons_url": "icons.json?v=1798169127",
+  "icons_url": "icons-4fc5e38e.json",
   "payloads": [
     {
       "id": "elnino-autoloader",
@@ -14,7 +14,7 @@
       "version": "elnino-v1.0.4",
       "category": "Loaders",
       "checksum": "44f71920066b884234cf74ac89fb5346eda90d173cccd5c1f5ed7b5a84a873bc",
-      "icon_key": "358c475cef15d34eb607d98a28b873880428240d44c8e94c22e90e05cb792a5e"
+      "icon_key": "d55f5fe840eff66119055dd0ef1fecbdb7fbef0fff85089376605a12dd9a26b1"
     },
     {
       "id": "kstuff",
@@ -42,7 +42,7 @@
       "version": "v1.50 (build 241)",
       "category": "System & Jailbreak",
       "checksum": "095484eded7ba8b26618ff61ea92932d6d85d5005f1ffc047503dca78ace4900",
-      "icon_key": "99eb7278d9c06986097316d2bfe3d022c321bcf91a2bdd666cb31cee0dd5f265"
+      "icon_key": "97fd689f30bd1c3bbb3b035a773f70a570ea6660772e12c6aa1b50aea8fdc455"
     },
     {
       "id": "ps5debug-ng",
