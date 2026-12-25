@@ -17,6 +17,4 @@ https://senaxx.github.io/ps5-fw14-payloads-mirror/payloads.json
 | `shadowmountplus-14.42.elf` | ShadowMountPlus for firmware 14.42: a background auto-mounter that mounts game dumps and adds them to the home screen, with a web library. Community build from Discord of version 1.7beta11-14.23; its source is not published. GPL-3. | based on [Fenix46/ShadowMountPlus-14.23](https://github.com/Fenix46/ShadowMountPlus-14.23) and [drakmor/ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus) |
 | `ps5debug-NG.elf` | ps5debug-NG ported to firmware 14.42, read-only build: a debugger server inside SceShellCore that lists processes, reads memory and maps, and sets software breakpoints. Every other write, execute and scan command is compiled out. GPL-3. | [Pharaoh2k/ps5debug-NG](https://github.com/Pharaoh2k/ps5debug-NG) (with 14.42 offsets added) |
 
-zftpd 1.7.2 is not included: it crashes with SIGILL at start on firmware 14.42. nexHEN already runs an FTP server (`ftpsrv.elf`) on port 2121.
-
 `payloads.json` gives each file's SHA-256 checksum.
