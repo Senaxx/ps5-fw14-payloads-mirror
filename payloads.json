@@ -14,6 +14,17 @@
       "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf"
     },
     {
+      "id": "nexhen-ps5",
+      "name": "nexHEN-PS5",
+      "filename": "nexHEN-PS5.elf",
+      "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/nexHEN-PS5.elf",
+      "description": "nexHEN v1.50: homebrew enabler with toolbox, plugins, cheats, package installer, FTP (2121) and klog (3232)",
+      "last_update": "2026-12-25",
+      "version": "v1.50",
+      "category": "System & Jailbreak",
+      "checksum": "90696a2dbda2ba57f0bdc970d88da053cec2b0da5e3f30972ebf9c6ad87caf04"
+    },
+    {
       "id": "ps5debug-ng",
       "name": "ps5debug-NG",
       "filename": "ps5debug-NG.elf",

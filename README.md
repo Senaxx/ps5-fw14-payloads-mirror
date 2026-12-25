@@ -12,9 +12,10 @@ https://senaxx.github.io/ps5-fw14-payloads-mirror/payloads.json
 
 | Payload | What it does | Source |
 |---|---|---|
+| `nexHEN-PS5.elf` | nexHEN v1.50: homebrew enabler. Adds a toolbox in Settings and the quick menu (payloads, plugins, cheats and patches, package installer, game overlay), folders on the home screen, and runs an FTP server (port 2121) and kernel log server (port 3232). Fake PKG support needs kstuff. GPL-3. | [ItsJokerZz/nexHEN](https://github.com/ItsJokerZz/nexHEN/releases/tag/v1.50) |
 | `kstuff.elf` | kstuff-ng: kernel patches that let the PS5 run fake-signed apps and packages (fself/fpkg). Load it once per boot, after the jailbreak. | [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) |
 | `ps5debug-NG.elf` | ps5debug-NG ported to firmware 14.42, read-only build: a debugger server inside SceShellCore that lists processes, reads memory and maps, and sets software breakpoints. Every other write, execute and scan command is compiled out. GPL-3. | [Pharaoh2k/ps5debug-NG](https://github.com/Pharaoh2k/ps5debug-NG) (with 14.42 offsets added) |
 
-zftpd 1.7.2 is not included: it crashes with SIGILL at start on firmware 14.42. NextHEN already runs an FTP server (`ftpsrv.elf`) on port 2121.
+zftpd 1.7.2 is not included: it crashes with SIGILL at start on firmware 14.42. nexHEN already runs an FTP server (`ftpsrv.elf`) on port 2121.
 
 `payloads.json` gives each file's SHA-256 checksum.
