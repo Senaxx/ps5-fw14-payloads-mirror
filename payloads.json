@@ -23,17 +23,6 @@
       "version": "local",
       "category": "Monitoring & Debugging",
       "checksum": "3cbf10755067949b2acc0459353d53fde6b48596e6f3ae94547b35237ddf63ac"
-    },
-    {
-      "id": "zftpd-ps5-v1.7.2",
-      "name": "zftpd-ps5-v1.7.2",
-      "filename": "zftpd-ps5-v1.7.2.elf",
-      "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/zftpd-ps5-v1.7.2.elf",
-      "description": "zftpd 1.7.2: zero-copy FTP server for file transfers to and from the PS5",
-      "last_update": "2026-12-25",
-      "version": "local",
-      "category": "Networking & Servers",
-      "checksum": "5a7d51e6a0d4b825321db577787762c4f8835e84d4ee5c2931566356f77de39b"
     }
   ]
 }
