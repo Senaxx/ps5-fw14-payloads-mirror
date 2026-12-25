@@ -1,0 +1,61 @@
+{
+  "name": "Senaxx FW14 payloads",
+  "icons_url": "icons.json",
+  "payloads": [
+    {
+      "id": "debugger",
+      "name": "debugger",
+      "filename": "debugger.elf",
+      "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/debugger.elf",
+      "description": "Debugger",
+      "last_update": "2026-12-25",
+      "version": "local",
+      "category": "Monitoring & Debugging",
+      "checksum": "73ec899f339968d12c5ff3542c02299a0e05e55e3d6c41b35eb71437504a0ae0"
+    },
+    {
+      "id": "hello_world",
+      "name": "hello_world",
+      "filename": "hello_world.elf",
+      "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/hello_world.elf",
+      "description": "Hello world test",
+      "last_update": "2026-12-25",
+      "version": "local",
+      "category": "Utilities & Tools",
+      "checksum": "7e83ada29c65041bc55c41a69934071175e6df9485516f9d3bf7dae9956bb092"
+    },
+    {
+      "id": "kstuff",
+      "name": "kstuff",
+      "filename": "kstuff.elf",
+      "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/kstuff.elf",
+      "description": "kstuff",
+      "last_update": "2026-12-25",
+      "version": "local",
+      "category": "System & Jailbreak",
+      "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf"
+    },
+    {
+      "id": "ps5debug-ng",
+      "name": "ps5debug-NG",
+      "filename": "ps5debug-NG.elf",
+      "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/ps5debug-NG.elf",
+      "description": "ps5debug NG",
+      "last_update": "2026-12-25",
+      "version": "local",
+      "category": "Monitoring & Debugging",
+      "checksum": "3cbf10755067949b2acc0459353d53fde6b48596e6f3ae94547b35237ddf63ac"
+    },
+    {
+      "id": "zftpd-ps5-v1.7.2",
+      "name": "zftpd-ps5-v1.7.2",
+      "filename": "zftpd-ps5-v1.7.2.elf",
+      "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/zftpd-ps5-v1.7.2.elf",
+      "description": "zftpd FTP server 1.7.2",
+      "last_update": "2026-12-25",
+      "version": "local",
+      "category": "Networking & Servers",
+      "checksum": "5a7d51e6a0d4b825321db577787762c4f8835e84d4ee5c2931566356f77de39b"
+    }
+  ]
+}
