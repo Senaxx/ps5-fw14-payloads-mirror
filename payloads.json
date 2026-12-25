@@ -3,6 +3,20 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "elnino-autoloader",
+      "name": "elnino-autoloader",
+      "filename": "elnino-autoloader.elf",
+      "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/elnino-autoloader.elf",
+      "source": "https://github.com/eymenhuda/elnino-autoloader/releases",
+      "source_direct": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.4/eymenhuda-elninoautoloader.elf",
+      "description": "ElNino autoloader v1.0.4 (eymenhuda fork): offline WebKit + kernel exploit for FW 14.00-14.42; installs a homescreen app that jailbreaks and hands off to the autoloader payload",
+      "last_update": "2026-12-25",
+      "version": "elnino-v1.0.4",
+      "category": "Loaders",
+      "checksum": "44f71920066b884234cf74ac89fb5346eda90d173cccd5c1f5ed7b5a84a873bc",
+      "icon_key": "358c475cef15d34eb607d98a28b873880428240d44c8e94c22e90e05cb792a5e"
+    },
+    {
       "id": "kstuff",
       "name": "kstuff",
       "filename": "kstuff.elf",
