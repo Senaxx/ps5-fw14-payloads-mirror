@@ -1,6 +1,6 @@
 {
   "name": "Senaxx FW14 payloads",
-  "icons_url": "icons-5bc8e2ca.json",
+  "icons_url": "icons-c016dd6e.json",
   "payloads": [
     {
       "id": "aniketoshen",
@@ -29,6 +29,20 @@
       "category": "Loaders",
       "checksum": "44f71920066b884234cf74ac89fb5346eda90d173cccd5c1f5ed7b5a84a873bc",
       "icon_key": "d55f5fe840eff66119055dd0ef1fecbdb7fbef0fff85089376605a12dd9a26b1"
+    },
+    {
+      "id": "hearbridge",
+      "name": "HearBridge",
+      "filename": "HearBridge.elf",
+      "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/HearBridge.elf",
+      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases",
+      "source_direct": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.5.3/HearBridge-1.5.3.elf",
+      "description": "HearBridge 1.5.3 by X-F1REBALL-X: plays PS5 game and system audio on Bluetooth headphones or earbuds (console Bluetooth or a USB dongle); control it from http://<ps5-ip>:6767. FW up to 14.42",
+      "last_update": "2026-12-25",
+      "version": "v1.5.3",
+      "category": "Utilities & Tools",
+      "checksum": "a78bb8f5b4d761309f01bafff4c3a65382fa79f99984306bcd143f2a492cff0d",
+      "icon_key": "13483a64d2effe772738983cdb0f497de82728723b13812c065de26088115594"
     },
     {
       "id": "kstuff",
