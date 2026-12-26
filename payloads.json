@@ -22,12 +22,12 @@
       "filename": "elnino-autoloader.elf",
       "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/elnino-autoloader.elf",
       "source": "https://github.com/eymenhuda/elnino-autoloader/releases",
-      "source_direct": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.5/eymenhuda-elninoautoloader.elf",
-      "description": "ElNino autoloader v1.0.5 (eymenhuda fork): offline WebKit + kernel exploit for FW 14.00-14.42; installs a homescreen app that jailbreaks and hands off to the autoloader payload; much faster jailbreak chain",
+      "source_direct": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.6/eymenhuda-elninoautoloader.elf",
+      "description": "ElNino autoloader v1.0.6 (eymenhuda fork): offline WebKit + kernel exploit for FW 14.00-14.42; installs a homescreen app that jailbreaks and hands off to the autoloader payload; much faster jailbreak chain",
       "last_update": "2026-12-26",
-      "version": "elnino-v1.0.5",
+      "version": "elnino-v1.0.6",
       "category": "Loaders",
-      "checksum": "55a6cbf5a974d3efe01324bb8bffa86e62aae25eebb4eca08c8efeef4625565e",
+      "checksum": "6769b9d98fea6404e05abab11ba4c0409256c0bb49d50ebb9fdc66578edeead7",
       "icon_key": "d55f5fe840eff66119055dd0ef1fecbdb7fbef0fff85089376605a12dd9a26b1"
     },
     {
@@ -50,12 +50,12 @@
       "filename": "kstuff.elf",
       "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/kstuff.elf",
       "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases",
-      "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.4/kstuff.elf",
-      "description": "ElKerninoStuff 0.1.4 (kstuff-ng for FW 14.00-14.42, Fenix46 build): kernel patches to run fake-signed apps and packages (fself/fpkg); faster alias-L2 fpkg install",
+      "source_direct": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.1.5/kstuff.elf",
+      "description": "ElKerninoStuff 0.1.5 (kstuff-ng for FW 14.00-14.42, Fenix46 build): kernel patches to run fake-signed apps and packages (fself/fpkg); faster alias-L2 fpkg install",
       "last_update": "2026-12-26",
-      "version": "v0.1.4",
+      "version": "v0.1.5",
       "category": "System & Jailbreak",
-      "checksum": "f8bcdcb34d06631cdc307df6a4b5aab83c09bb1fc6eb839470f4ddfbea02f4d9",
+      "checksum": "0c6c39e512a52aba6f5075dbb699a60aa76f9848e13e4f323e7f4115c577a7c2",
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
