@@ -19,9 +19,7 @@ https://senaxx.github.io/ps5-fw14-payloads-mirror/payloads.json
 | `ShadowMountPlus.elf` | ShadowMountPlus 1.7beta13b: a background auto-mounter that mounts game dumps and images and adds them to the home screen, with a web library. Has offsets up to firmware 14.42, plus testkit/devkit detection. GPL-3. | [drakmor/ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus/releases/tag/1.17beta13b) |
 | `elnino-autoloader.elf` | ElNino autoloader v1.0.6 (eymenhuda's fork): an offline WebKit + kernel exploit for firmware 14.00-14.42. Sent once to elfldr, it installs a homescreen app that runs the whole jailbreak from local cache (no PC or network), then hands off to an autoloader payload. No license stated upstream. | [eymenhuda/elnino-autoloader](https://github.com/eymenhuda/elnino-autoloader/releases/tag/elnino-v1.0.6) |
 | `ps5debug-NG.elf` | ps5debug-NG v1.3.4: a debugger server inside SceShellCore that lists processes, reads and writes memory and sets breakpoints, for PC debugger clients. FW 14.00-14.42, software watchpoints, offline boot. GPL-3. | [Pharaoh2k/ps5debug-NG](https://github.com/Pharaoh2k/ps5debug-NG/releases) |
-
 | `HearBridge.elf` | HearBridge 1.5.3 by X-F1REBALL-X: plays your PS5's game and system audio on regular Bluetooth headphones or earbuds, using the console's own Bluetooth or a USB dongle. After sending it, control it from `http://<ps5-ip>:6767`. Firmware up to 14.42. GPL-3. | [X-F1REBALL-X/HearBridge-PS5](https://github.com/X-F1REBALL-X/HearBridge-PS5/releases) |
-
 | `map.elf` | map 1.0.5 (14.42 beta) by tzc: a mod menu for GTA VI **story mode** with a pet companion system. Send it to elfldr, then open/close the menu with R3 + D-pad Left. This beta build is for `PPSA38500` on firmware 14.42 only. No license stated upstream. Not affiliated with Rockstar Games or Sony. | [re4re43/map](https://github.com/re4re43/map/releases) |
 
 `payloads.json` gives each file's SHA-256 checksum.
