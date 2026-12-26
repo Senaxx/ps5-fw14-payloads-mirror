@@ -72,6 +72,20 @@
       "checksum": "f221df1e1df89259353fd1d3037efa120e36bda5c4f0726e80d06d9df1ee06da"
     },
     {
+      "id": "nexhen-eclipse",
+      "name": "nexHEN-Eclipse",
+      "filename": "nexHEN-Eclipse.elf",
+      "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/nexHEN-Eclipse.elf",
+      "source": "https://github.com/ReSo72/nexHEN-Eclipse/releases",
+      "source_direct": "https://github.com/ReSo72/nexHEN-Eclipse/releases/download/eclipse-v2.00/nexHEN-PS5.elf",
+      "description": "nexHEN-Eclipse v2.00 (ReSo72 fork of ItsJokerZz nexHEN): same homebrew enabler with PS5 FW 14.40/14.42 fixes (ptrace-free cheats, entry-stub patches, XOM guard) and a red logo",
+      "last_update": "2026-12-26",
+      "version": "eclipse-v2.00",
+      "category": "System & Jailbreak",
+      "checksum": "cee152e47b0d679625ca9f8f3731c31f9cf7d9ec13b47f719ee21526ae0a9313",
+      "icon_key": "97fd689f30bd1c3bbb3b035a773f70a570ea6660772e12c6aa1b50aea8fdc455"
+    },
+    {
       "id": "nexhen-ps5",
       "name": "nexHEN-PS5",
       "filename": "nexHEN-PS5.elf",
