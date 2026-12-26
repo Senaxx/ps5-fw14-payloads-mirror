@@ -1,6 +1,6 @@
 {
   "name": "Senaxx FW14 payloads",
-  "icons_url": "icons-c016dd6e.json",
+  "icons_url": "icons-a8cd94b9.json",
   "payloads": [
     {
       "id": "aniketoshen",
@@ -83,7 +83,7 @@
       "version": "eclipse-v2.00",
       "category": "System & Jailbreak",
       "checksum": "cee152e47b0d679625ca9f8f3731c31f9cf7d9ec13b47f719ee21526ae0a9313",
-      "icon_key": "97fd689f30bd1c3bbb3b035a773f70a570ea6660772e12c6aa1b50aea8fdc455"
+      "icon_key": "cb0f654e6aa09127c4c2184eb4d2dcd0c784a3b266da335b61299dacdef9a435"
     },
     {
       "id": "nexhen-ps5",
