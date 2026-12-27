@@ -1,6 +1,6 @@
 {
   "name": "Senaxx FW14 payloads",
-  "icons_url": "icons-a8cd94b9.json",
+  "icons_url": "icons-46fd501d.json",
   "payloads": [
     {
       "id": "aio-activator",
@@ -13,7 +13,8 @@
       "last_update": "2026-12-27",
       "version": "v2.3.0",
       "category": "Utilities & Tools",
-      "checksum": "b36a9d4890be2c7fb40db399a3b80a34ffe365ebc76ae7cd69c553472aca64c6"
+      "checksum": "b36a9d4890be2c7fb40db399a3b80a34ffe365ebc76ae7cd69c553472aca64c6",
+      "icon_key": "a00c67f96b7e6d9c47752eb587f967b6c627f7d1b09b2f4d6b71a7939b1a4dc5"
     },
     {
       "id": "aniketoshen",
@@ -111,6 +112,20 @@
       "category": "System & Jailbreak",
       "checksum": "095484eded7ba8b26618ff61ea92932d6d85d5005f1ffc047503dca78ace4900",
       "icon_key": "97fd689f30bd1c3bbb3b035a773f70a570ea6660772e12c6aa1b50aea8fdc455"
+    },
+    {
+      "id": "prosperomgr",
+      "name": "ProsperoMgr",
+      "filename": "ProsperoMgr.elf",
+      "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/ProsperoMgr.elf",
+      "source": "https://github.com/notmaj0r/ProsperoMgr/releases",
+      "source_direct": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.2/ProsperoMgr.elf",
+      "description": "Prospero Manager v1.2.2 by notmaj0r: web-based PS5 manager (open http://<ps5-ip>) for PKG install, download/decrypt, file browser and more; bundles ftpsrv and klogsrv. FW 14.00-14.42",
+      "last_update": "2026-12-27",
+      "version": "v1.2.2",
+      "category": "Utilities & Tools",
+      "checksum": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1",
+      "icon_key": "eafce643985a322c5b8429a423a6445ac128395bf08dd81bb9a86300dcde8d6d"
     },
     {
       "id": "ps5debug-ng",
