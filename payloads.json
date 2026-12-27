@@ -3,6 +3,19 @@
   "icons_url": "icons-a8cd94b9.json",
   "payloads": [
     {
+      "id": "aio-activator",
+      "name": "AIO-Activator",
+      "filename": "AIO-Activator.elf",
+      "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/AIO-Activator.elf",
+      "source": "https://github.com/Epinorr/ps5-account-activator/releases",
+      "source_direct": "https://github.com/Epinorr/ps5-account-activator/releases/download/v2.3.0/AIO-Activator_v2.3.0.elf",
+      "description": "AIO-Activator v2.3.0 by Epinorr: writes NP fake sign-in files (auth.dat/config.dat) to activate a PSN account on a jailbroken PS5, then reboot; FW 14.00-14.42. Based on earthonion's np-fake-signin",
+      "last_update": "2026-12-27",
+      "version": "v2.3.0",
+      "category": "Utilities & Tools",
+      "checksum": "b36a9d4890be2c7fb40db399a3b80a34ffe365ebc76ae7cd69c553472aca64c6"
+    },
+    {
       "id": "aniketoshen",
       "name": "AniketosHEN",
       "filename": "AniketosHEN.elf",
