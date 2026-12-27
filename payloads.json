@@ -90,8 +90,8 @@
       "name": "nexHEN-Eclipse",
       "filename": "nexHEN-Eclipse.elf",
       "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/nexHEN-Eclipse.elf",
-      "source": "https://github.com/ReSo72/nexHEN-Eclipse/releases",
-      "source_direct": "https://github.com/ReSo72/nexHEN-Eclipse/releases/download/eclipse-v2.00/nexHEN-PS5.elf",
+      "source": "https://github.com/ReSo72/nexHEN-Eclipse",
+      "source_direct": "https://senaxx.github.io/ps5-fw14-payloads-mirror/nexHEN-Eclipse.elf",
       "description": "nexHEN-Eclipse v2.00 (ReSo72 fork of ItsJokerZz nexHEN): same homebrew enabler with PS5 FW 14.40/14.42 fixes (ptrace-free cheats, entry-stub patches, XOM guard) and a red logo",
       "last_update": "2026-12-26",
       "version": "eclipse-v2.00",
@@ -147,12 +147,12 @@
       "filename": "ShadowMountPlus.elf",
       "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/ShadowMountPlus.elf",
       "source": "https://github.com/drakmor/ShadowMountPlus/releases",
-      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.17beta13b/shadowmountplus.elf",
-      "description": "ShadowMountPlus 1.7beta13b by drakmor: background auto-mounter for game dumps, with web library (FW up to 14.42); adds testkit/devkit detection",
-      "last_update": "2026-12-26",
-      "version": "1.7beta13b",
+      "source_direct": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta14a/ShadowMountPlus_1.7beta14a.zip",
+      "description": "ShadowMountPlus 1.7beta14a by drakmor: background auto-mounter for game dumps, with web library (FW up to 14.42); adds testkit/devkit detection. Pre-release; ELF is inside the upstream .zip",
+      "last_update": "2026-12-27",
+      "version": "1.7beta14a",
       "category": "Games",
-      "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
+      "checksum": "5972bb863c056cbc8f01631386c091057dfdf00f0fdef2f18d8953672cec5808",
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
     }
   ]
