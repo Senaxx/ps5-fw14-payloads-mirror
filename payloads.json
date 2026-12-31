@@ -1,6 +1,6 @@
 {
   "name": "Senaxx FW14 payloads",
-  "icons_url": "icons-46fd501d.json",
+  "icons_url": "icons-4cd45321.json",
   "payloads": [
     {
       "id": "aio-activator",
@@ -43,6 +43,20 @@
       "category": "Loaders",
       "checksum": "43b17b3bb177713469310ce7c7891b03273a78bf4c33eb5971d2440b1b028e81",
       "icon_key": "d55f5fe840eff66119055dd0ef1fecbdb7fbef0fff85089376605a12dd9a26b1"
+    },
+    {
+      "id": "flan-saves",
+      "name": "flan-saves",
+      "filename": "flan-saves.elf",
+      "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/flan-saves.elf",
+      "source": "https://github.com/0xFlan/flan-saves/releases",
+      "source_direct": "https://github.com/0xFlan/flan-saves/releases/download/v1.6.1/flan-saves.elf",
+      "description": "Flan Saves 1.6.1 by 0xFlan: on-console PS5 save manager and editor; back up, copy, import from USB and edit game saves per user. FW up to 14.42",
+      "last_update": "2026-12-31",
+      "version": "1.6.1",
+      "category": "Utilities & Tools",
+      "checksum": "a09ce06c4a84f44b69f60e3a723d75651d69cd4bcd8d498be309f8cf1de1ab4b",
+      "icon_key": "7e878e9ba4b83e853343fa84e315b3f045fdcb135fb14729bfd4b763f8fe76e5"
     },
     {
       "id": "hearbridge",
