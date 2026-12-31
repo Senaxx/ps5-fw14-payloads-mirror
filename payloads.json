@@ -1,6 +1,6 @@
 {
   "name": "Senaxx FW14 payloads",
-  "icons_url": "icons-4cd45321.json",
+  "icons_url": "icons-4136e8df.json",
   "payloads": [
     {
       "id": "aio-activator",
@@ -83,7 +83,8 @@
       "last_update": "2026-12-31",
       "version": "v1.06-p2k.4",
       "category": "System & Jailbreak",
-      "checksum": "641ddeeef7ba2db8627874e73d2392121690eeed76d84ee203a7d26092cd6838"
+      "checksum": "641ddeeef7ba2db8627874e73d2392121690eeed76d84ee203a7d26092cd6838",
+      "icon_key": "76348b071ef9375d4223315616a6cf655e9e1329daacefc3c9e5646edf48e96e"
     },
     {
       "id": "kstuff",
