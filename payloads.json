@@ -1,6 +1,6 @@
 {
   "name": "Senaxx FW14 payloads",
-  "icons_url": "icons-4136e8df.json",
+  "icons_url": "icons-b7ded0d1.json",
   "payloads": [
     {
       "id": "aio-activator",
@@ -154,6 +154,20 @@
       "category": "Utilities & Tools",
       "checksum": "642e132dbd4323a259a42278d32fd4f6ff8d3d74058b339ac689b5df998fb1b1",
       "icon_key": "eafce643985a322c5b8429a423a6445ac128395bf08dd81bb9a86300dcde8d6d"
+    },
+    {
+      "id": "ps5-app-dumper",
+      "name": "ps5-app-dumper",
+      "filename": "ps5-app-dumper.elf",
+      "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/ps5-app-dumper.elf",
+      "source": "https://github.com/zefie/ps5-app-dumper/releases",
+      "source_direct": "https://github.com/zefie/ps5-app-dumper/releases/download/v2.10.6/ps5-app-dumper.rar",
+      "description": "PS5 App Dumper v2.10.6 by zefie: on-console dumper for installed PS4/PS5 games to USB, M.2 (/mnt/ext1) or SMB, with optional direct-to-fPKG packing and DLC. Full PS4 dumps on 14.42; PS5 dumps partial on 14.42 (eboot.bin not decrypted). Fully tested on 14.10",
+      "last_update": "2026-12-31",
+      "version": "v2.10.6",
+      "category": "Utilities & Tools",
+      "checksum": "c3c76ea7857d9995f4fa9c4f6eb6f2e7245cf6ec208a492e1d6320843d079c83",
+      "icon_key": "23d2e9023cab74f40ff20c2633ffca879f29403fa9aa6b1a5d17bfce12e90036"
     },
     {
       "id": "ps5debug-ng",
