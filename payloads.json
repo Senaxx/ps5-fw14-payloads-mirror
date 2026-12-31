@@ -73,6 +73,19 @@
       "icon_key": "13483a64d2effe772738983cdb0f497de82728723b13812c065de26088115594"
     },
     {
+      "id": "kstuff-p2k",
+      "name": "kstuff-p2k",
+      "filename": "kstuff-p2k.elf",
+      "url": "https://senaxx.github.io/ps5-fw14-payloads-mirror/kstuff-p2k.elf",
+      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases",
+      "source_direct": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.4/kstuff-ng-p2k-1.06.4.elf",
+      "description": "Kstuff-ng-p2k v1.06.4 by Pharaoh2k (kstuff-ng fork): single unified payload for FW 1.00-14.42; hardened DLC/encrypted-FPKG support, ~2x faster FPKG boot/rest-mode wake on 11.60-13.60, cleaner shutdown/rest-mode handling",
+      "last_update": "2026-12-31",
+      "version": "v1.06-p2k.4",
+      "category": "System & Jailbreak",
+      "checksum": "641ddeeef7ba2db8627874e73d2392121690eeed76d84ee203a7d26092cd6838"
+    },
+    {
       "id": "kstuff",
       "name": "kstuff",
       "filename": "kstuff.elf",
